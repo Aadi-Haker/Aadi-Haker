@@ -104,16 +104,16 @@ Web Development · Cybersecurity · Ethical Hacking
 | 🎓 **Student Record Management System** | System for managing student records |
 | 🧑‍💼 **Employee Record Management System** | System for managing employee records |
 
-➡️ [Explore my repositories](https://github.com/AaDI-HAKER?tab=repositories)
+➡️ [Explore my repositories](https://github.com/Aadi-Haker?tab=repositories)
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AaDI-HAKER&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AaDI-HAKER&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Aadi-Haker&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadi-Haker&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
 
-<img src="https://streak-stats.demolab.com?user=AaDI-HAKER&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Aadi-Haker&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
@@ -122,7 +122,7 @@ Web Development · Cybersecurity · Ethical Hacking
 <div align="center">
 
 [![Instagram](https://img.shields.io/badge/Instagram-aadi__32121-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aadi_32121)
-[![GitHub](https://img.shields.io/badge/GitHub-AaDI--HAKER-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AaDI-HAKER)
+[![GitHub](https://img.shields.io/badge/GitHub-Aadi--Haker-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AaDI-HAKER)
 
 *"Build it. Break it (with permission). Make it stronger."*
 
