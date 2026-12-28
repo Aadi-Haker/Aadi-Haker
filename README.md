@@ -109,10 +109,6 @@ Web Development · Cybersecurity · Ethical Hacking
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Aadi-Haker&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aadi-Haker&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
-
 <img src="https://streak-stats.demolab.com?user=Aadi-Haker&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
