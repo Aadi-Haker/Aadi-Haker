@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Aditya%20Kumar%20Pandey&fontSize=42&fontColor=ffffff&fontAlignY=38" alt="Aditya Kumar Pandey" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Aaditya%20Kumar%20Pandey&fontSize=42&fontColor=ffffff&fontAlignY=38" alt="Aaditya Kumar Pandey" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Ethical%20Hacker%20%7C%20Penetration%20Tester%20%7C%20Bug%20Hunter;AI%20Engineer%20%7C%20AI%20Security%20Engineer;Full-Stack%20Web%20%26%20App%20Developer;OSINT%20%7C%20Cybersecurity%20%7C%20Data%20Analytics" alt="Roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines= Ethical%20Hacker%20%7C%20Penetration%20Tester%20%7C%20Bug%20Hunter;AI%20Engineer%20%7C%20AI%20Security%20Engineer;Full-Stack%20Web%20%26%20App%20Developer;OSINT%20%7C%20Cybersecurity%20%7C%20Data%20Analytics" alt="Roles" />
 
 </div>
 
